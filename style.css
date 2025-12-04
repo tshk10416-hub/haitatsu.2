@@ -1,0 +1,201 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+}
+
+header {
+    background: #007bff;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+/* 地図エリア */
+#map {
+    height: 40%; /* 画面の40%を地図に */
+    width: 100%;
+    flex-shrink: 0;
+}
+
+/* 下部エリア */
+#container {
+    height: 60%; /* 残り60%を入力とリストに */
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; /* 全体のスクロールは禁止 */
+}
+
+/* 入力エリア全体をスクロール可能に */
+.input-scroll-area {
+    padding: 10px;
+    overflow-y: auto;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.input-group {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+}
+
+.instruction {
+    font-size: 0.85em;
+    color: #d9534f;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+/* 住所検索ボックスのレイアウト */
+.address-search-box {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 8px;
+}
+
+.address-search-box input {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+.search-btn {
+    background: #17a2b8;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 0 10px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+input[type="text"], select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+textarea {
+    resize: vertical; /* 縦方向のみリサイズ可 */
+}
+
+.form-row {
+    margin-bottom: 8px;
+}
+
+.form-row label {
+    font-size: 0.9em;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 3px;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1.1em;
+    margin-top: 5px;
+}
+
+.btn:hover {
+    background: #218838;
+}
+
+/* リスト・検索エリア */
+.list-section {
+    border-top: 2px solid #eee;
+    padding-top: 15px;
+}
+
+.search-box {
+    margin-bottom: 10px;
+    border: 1px solid #aaa;
+}
+
+.destination-item {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.destination-item:hover {
+    background: #f0f8ff;
+    border-color: #007bff;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.item-title {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #333;
+}
+
+.delivery-time-badge {
+    background: #ffc107;
+    color: #333;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+.item-address {
+    font-size: 0.9em;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.item-note {
+    font-size: 0.85em;
+    color: #666;
+    background: #eee;
+    padding: 4px 8px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.item-actions {
+    text-align: right;
+    margin-top: 8px;
+}
+
+.delete-btn {
+    color: #dc3545;
+    border: 1px solid #dc3545;
+    background: white;
+    cursor: pointer;
+    font-size: 0.8em;
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+
+.delete-btn:hover {
+    background: #dc3545;
+    color: white;
+}
